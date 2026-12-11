@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Lab4Core/Lab4Core.csproj" />
+  <Project Path="FileEncryptorApp/FileEncryptorApp.csproj" />
+  <Project Path="ProcessManagerApp/ProcessManagerApp.csproj" />
+</Solution>

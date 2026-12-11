@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AtmLibrary/AtmLibrary.csproj" />
+  <Project Path="AtmConsole/AtmConsole.csproj" />
+  <Project Path="AtmWinForms/AtmWinForms.csproj" />
+</Solution>
